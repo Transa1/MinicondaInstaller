@@ -83,7 +83,3 @@ Para macOS con chip Apple Silicon (M1/M2…), puedes usar el instalador en lí
   ```  
 
 ---
-
-## Conclusión  
-Siguiendo estos pasos podrás instalar Miniconda tanto en Windows (modo gráfico) como en macOS para Apple Silicon (vía CLI).  
-Una vez instalado, podrás administrar entornos y paquetes de Python de forma aislada usando `conda`.  
